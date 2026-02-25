@@ -1,0 +1,11 @@
+build/
+.gradle/
+.idea/
+*.iml
+.DS_Store
+out/
+*.class
+*.jar
+*.log
+~/.kvstore/
+.agents/scratchpad/
